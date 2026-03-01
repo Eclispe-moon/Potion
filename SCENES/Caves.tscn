@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bsn4reullc8pg"]
+
+[ext_resource type="Texture2D" uid="uid://3kno58nd2mqj" path="res://ART/Cave Interior.png" id="1_be1aa"]
+[ext_resource type="Script" uid="uid://cq733u8ps0ltd" path="res://SCRIPTS/caves.gd" id="1_fth1g"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fth1g"]
+bg_color = Color(0.40924215, 0.3428835, 0.63412887, 1)
+
+[node name="Node2D" type="Node2D" unique_id=1099981337]
+script = ExtResource("1_fth1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2005182262]
+position = Vector2(585, 324)
+scale = Vector2(0.4845, 0.44766667)
+texture = ExtResource("1_be1aa")
+
+[node name="Return" type="Button" parent="." unique_id=871839836]
+offset_left = 110.0
+offset_top = 228.0
+offset_right = 212.0
+offset_bottom = 259.0
+theme_override_colors/font_color = Color(0.95700586, 0.88710743, 1.189, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_fth1g")
+text = "Potion Shop"
+
+[connection signal="pressed" from="Return" to="." method="_on_return_pressed"]

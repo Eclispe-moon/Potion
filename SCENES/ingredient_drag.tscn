@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://3cg51dbynur0"]
+
+[ext_resource type="Texture2D" uid="uid://cellmgp7c7ftd" path="res://ART/PLCHLDR_RCT.png" id="1_kya4y"]
+[ext_resource type="Script" uid="uid://cibj4xbhtm7lb" path="res://SCRIPTS/IngredientDrag.gd" id="2_2jpw2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8te5e"]
+
+[node name="IngredientDrag" type="TextureRect" unique_id=1642957372]
+custom_minimum_size = Vector2(40, 40)
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_kya4y")
+expand_mode = 1
+script = ExtResource("2_2jpw2")
+
+[node name="Panel" type="Panel" parent="." unique_id=417451623]
+visible = false
+show_behind_parent = true
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_8te5e")

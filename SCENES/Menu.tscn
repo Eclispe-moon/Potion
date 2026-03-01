@@ -1,0 +1,112 @@
+[gd_scene format=3 uid="uid://dv5waemdf8rtv"]
+
+[ext_resource type="Script" uid="uid://baferwawrhu77" path="res://node_2d.gd" id="1_b6gbn"]
+[ext_resource type="Texture2D" uid="uid://bfheh87k746ms" path="res://ART/Potions/BluePotion.PNG" id="2_ik3n4"]
+[ext_resource type="Texture2D" uid="uid://becbit7cl81ow" path="res://ART/Potions/PurplePotion.PNG" id="3_geepg"]
+[ext_resource type="Texture2D" uid="uid://bnedmivtlhlwg" path="res://ART/Potions/YellowPotion.PNG" id="4_mdlfr"]
+[ext_resource type="Texture2D" uid="uid://bd52art6mdya3" path="res://ART/Potions/OrangePotion.PNG" id="5_i128o"]
+[ext_resource type="Texture2D" uid="uid://ptnmr6uvo5ic" path="res://ART/INGREDIENTS/Stardust.PNG" id="6_s7oqo"]
+[ext_resource type="Texture2D" uid="uid://bah762jvtpn5v" path="res://ART/INGREDIENTS/BelladonnaBerries.PNG" id="7_x5gxc"]
+[ext_resource type="Texture2D" uid="uid://coxeh76atag2l" path="res://ART/INGREDIENTS/StarMetal.PNG" id="8_r8o0g"]
+[ext_resource type="Texture2D" uid="uid://mpn8015qmkai" path="res://ART/INGREDIENTS/ClingingIvy.PNG" id="9_lyf88"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ogwl4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g61l6"]
+bg_color = Color(0.15577075, 0.43265754, 0.6045207, 1)
+
+[node name="Node2D" type="Node2D" unique_id=1867254374]
+script = ExtResource("1_b6gbn")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1368064270]
+offset_left = 82.0
+offset_top = -10.0
+offset_right = 1084.0
+offset_bottom = 657.0
+color = Color(0.039670706, 0.11674801, 0.2776456, 1)
+
+[node name="Label2" type="Label" parent="." unique_id=974928636]
+offset_left = 388.0
+offset_top = 125.0
+offset_right = 769.0
+offset_bottom = 265.0
+theme_override_colors/font_color = Color(0.597383, 0.0063573737, 1.134541, 1)
+theme_override_font_sizes/font_size = 102
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ogwl4")
+text = "Potions"
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="." unique_id=655598521]
+offset_left = 1001.0
+offset_top = 15.0
+offset_right = 1054.0
+offset_bottom = 38.0
+theme_override_colors/font_color = Color(0.5223644, 0.63472056, 1, 1)
+text = "Eclispe"
+
+[node name="Start" type="Button" parent="." unique_id=1927345204]
+offset_left = 426.0
+offset_top = 350.0
+offset_right = 719.0
+offset_bottom = 426.0
+theme_override_colors/font_color = Color(0.40933993, 0.845094, 0.9832652, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_g61l6")
+text = "Start"
+
+[node name="Button2" type="Button" parent="." unique_id=338356190]
+offset_left = 423.0
+offset_top = 463.0
+offset_right = 716.0
+offset_bottom = 539.0
+theme_override_colors/font_color = Color(0.40933993, 0.845094, 0.9832652, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_g61l6")
+text = "Quit"
+
+[node name="BluePotion" type="Sprite2D" parent="." unique_id=1822230076]
+position = Vector2(128, 599.00006)
+scale = Vector2(0.278169, 0.27816904)
+texture = ExtResource("2_ik3n4")
+
+[node name="PurplePotion" type="Sprite2D" parent="." unique_id=526982901]
+position = Vector2(191.00002, 603)
+rotation = -0.24175581
+scale = Vector2(0.2482325, 0.24823251)
+texture = ExtResource("3_geepg")
+
+[node name="YellowPotion" type="Sprite2D" parent="." unique_id=1475060157]
+position = Vector2(1030, 589)
+scale = Vector2(0.21581769, 0.2158177)
+texture = ExtResource("4_mdlfr")
+
+[node name="OrangePotion" type="Sprite2D" parent="." unique_id=1980058716]
+position = Vector2(969, 606)
+scale = Vector2(0.17083348, 0.17083347)
+texture = ExtResource("5_i128o")
+
+[node name="Stardust" type="Sprite2D" parent="." unique_id=1018707731]
+position = Vector2(661, 323)
+rotation = -1.5631434
+scale = Vector2(0.5244741, 0.52447414)
+texture = ExtResource("6_s7oqo")
+
+[node name="BelladonnaBerries" type="Sprite2D" parent="." unique_id=1608822156]
+position = Vector2(387, 575.00006)
+rotation = 0.18258055
+scale = Vector2(0.527711, 0.6286239)
+texture = ExtResource("7_x5gxc")
+
+[node name="StarMetal" type="Sprite2D" parent="." unique_id=1456247930]
+position = Vector2(739.00006, 595)
+scale = Vector2(0.56875, 0.56874996)
+texture = ExtResource("8_r8o0g")
+
+[node name="ClingingIvy" type="Sprite2D" parent="." unique_id=73196324]
+position = Vector2(488, 179)
+scale = Vector2(0.291012, 0.36363643)
+texture = ExtResource("9_lyf88")
+
+[connection signal="pressed" from="Start" to="." method="_on_start_pressed"]

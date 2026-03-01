@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bayjlj21jk5sb"]
+
+[ext_resource type="Script" uid="uid://bw5dufmacf6vn" path="res://SCRIPTS/slot1.gd" id="1_eatjk"]
+[ext_resource type="Texture2D" uid="uid://cellmgp7c7ftd" path="res://ART/PLCHLDR_RCT.png" id="1_ig8lq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pyseu"]
+
+[node name="Slot1" type="TextureRect" unique_id=47873754]
+custom_minimum_size = Vector2(40, 40)
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_ig8lq")
+expand_mode = 1
+script = ExtResource("1_eatjk")
+
+[node name="Panel" type="Panel" parent="." unique_id=1571827418]
+visible = false
+show_behind_parent = true
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_pyseu")

@@ -1,0 +1,166 @@
+[gd_scene format=3 uid="uid://w877d67211kn"]
+
+[ext_resource type="Script" uid="uid://j2cw10hlty7d" path="res://SCRIPTS/main.gd" id="1_25g75"]
+[ext_resource type="Texture2D" uid="uid://bughd2lns2bg6" path="res://ART/Potion Station 3.png" id="2_25g75"]
+[ext_resource type="PackedScene" uid="uid://3cg51dbynur0" path="res://SCENES/ingredient_drag.tscn" id="2_rloyi"]
+[ext_resource type="Texture2D" uid="uid://bah762jvtpn5v" path="res://ART/INGREDIENTS/BelladonnaBerries.PNG" id="3_opxng"]
+[ext_resource type="Texture2D" uid="uid://mpn8015qmkai" path="res://ART/INGREDIENTS/ClingingIvy.PNG" id="4_677aw"]
+[ext_resource type="Texture2D" uid="uid://lh5pdmkvf7hp" path="res://ART/INGREDIENTS/EmberCinnamons.PNG" id="5_l3fbk"]
+[ext_resource type="Texture2D" uid="uid://ptnmr6uvo5ic" path="res://ART/INGREDIENTS/Stardust.PNG" id="6_25g75"]
+[ext_resource type="Texture2D" uid="uid://coxeh76atag2l" path="res://ART/INGREDIENTS/StarMetal.PNG" id="7_11uuh"]
+[ext_resource type="Texture2D" uid="uid://becbit7cl81ow" path="res://ART/Potions/PurplePotion.PNG" id="9_11uuh"]
+[ext_resource type="PackedScene" uid="uid://bayjlj21jk5sb" path="res://SCENES/slot_1.tscn" id="9_iqbg3"]
+[ext_resource type="Texture2D" uid="uid://bd52art6mdya3" path="res://ART/Potions/OrangePotion.PNG" id="10_601ec"]
+[ext_resource type="Texture2D" uid="uid://bfheh87k746ms" path="res://ART/Potions/BluePotion.PNG" id="11_kixuv"]
+[ext_resource type="Texture2D" uid="uid://bnedmivtlhlwg" path="res://ART/Potions/YellowPotion.PNG" id="12_1o530"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kixuv"]
+bg_color = Color(0.047415435, 0.18163237, 0.28964055, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1o530"]
+bg_color = Color(0.30058813, 0.5271153, 0.85397625, 1)
+
+[node name="Node2D" type="Node2D" unique_id=1157041769]
+script = ExtResource("1_25g75")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=735233711]
+z_index = -2
+position = Vector2(574, 326)
+scale = Vector2(0.4615, 0.44799998)
+texture = ExtResource("2_25g75")
+
+[node name="Ingredient1" parent="." unique_id=1642957372 instance=ExtResource("2_rloyi")]
+custom_minimum_size = Vector2(85, 85)
+offset_left = 300.0
+offset_top = 76.0
+offset_right = 385.0
+offset_bottom = 161.0
+texture = ExtResource("3_opxng")
+stretch_mode = 5
+
+[node name="Ingredient2" parent="." unique_id=426252158 instance=ExtResource("2_rloyi")]
+custom_minimum_size = Vector2(110, 85)
+offset_left = 403.0
+offset_top = 97.0
+offset_right = 513.0
+offset_bottom = 182.0
+texture = ExtResource("4_677aw")
+stretch_mode = 6
+
+[node name="Ingredient3" parent="." unique_id=262905894 instance=ExtResource("2_rloyi")]
+custom_minimum_size = Vector2(85, 85)
+offset_left = 525.0
+offset_top = 74.0
+offset_right = 610.0
+offset_bottom = 159.0
+texture = ExtResource("5_l3fbk")
+stretch_mode = 5
+
+[node name="Ingredient4" parent="." unique_id=677474321 instance=ExtResource("2_rloyi")]
+custom_minimum_size = Vector2(85, 85)
+offset_left = 622.0
+offset_top = 72.0
+offset_right = 707.0
+offset_bottom = 157.0
+texture = ExtResource("6_25g75")
+stretch_mode = 5
+
+[node name="Ingredient5" parent="." unique_id=1282256917 instance=ExtResource("2_rloyi")]
+custom_minimum_size = Vector2(85, 85)
+offset_left = 725.0
+offset_top = 73.0
+offset_right = 810.0
+offset_bottom = 158.0
+texture = ExtResource("7_11uuh")
+stretch_mode = 5
+
+[node name="Slot1" parent="." unique_id=47873754 instance=ExtResource("9_iqbg3")]
+offset_left = 476.0
+offset_top = 550.0
+offset_right = 516.0
+offset_bottom = 590.0
+
+[node name="Slot2" parent="." unique_id=1410897891 instance=ExtResource("9_iqbg3")]
+offset_left = 527.0
+offset_top = 552.0
+offset_right = 567.0
+offset_bottom = 592.0
+
+[node name="Slot3" parent="." unique_id=725692895 instance=ExtResource("9_iqbg3")]
+offset_left = 579.0
+offset_top = 551.0
+offset_right = 619.0
+offset_bottom = 591.0
+
+[node name="Slot4" parent="." unique_id=1729699752 instance=ExtResource("9_iqbg3")]
+offset_left = 631.0
+offset_top = 550.0
+offset_right = 671.0
+offset_bottom = 590.0
+
+[node name="OrangePotion" type="TextureButton" parent="." unique_id=1288939209]
+offset_left = 534.0
+offset_top = 338.00003
+offset_right = 894.0
+offset_bottom = 797.0
+scale = Vector2(0.21, 0.21)
+texture_normal = ExtResource("10_601ec")
+
+[node name="BluePotion" type="TextureButton" parent="." unique_id=1013104723]
+offset_left = 542.00006
+offset_top = 347.00003
+offset_right = 826.00006
+offset_bottom = 715.0
+scale = Vector2(0.21, 0.21)
+texture_normal = ExtResource("11_kixuv")
+
+[node name="YellowPotion" type="TextureButton" parent="." unique_id=994291869]
+offset_left = 535.00006
+offset_top = 317.0
+offset_right = 908.00006
+offset_bottom = 854.0
+scale = Vector2(0.21, 0.21)
+texture_normal = ExtResource("12_1o530")
+
+[node name="PurplePotion" type="TextureButton" parent="." unique_id=44914540]
+offset_left = 542.0
+offset_top = 345.00003
+offset_right = 830.0
+offset_bottom = 748.0
+scale = Vector2(0.21, 0.21)
+action_mode = 0
+texture_normal = ExtResource("9_11uuh")
+
+[node name="Button" type="Button" parent="." unique_id=1528683143]
+offset_left = 972.0
+offset_top = 567.0
+offset_right = 1025.0
+offset_bottom = 598.0
+theme_override_colors/font_color = Color(0.7432815, 0.9043309, 0.97806245, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_kixuv")
+text = "Caves"
+
+[node name="Menu Back" type="Button" parent="." unique_id=261791018]
+offset_left = 125.0
+offset_top = 564.0
+offset_right = 178.0
+offset_bottom = 595.0
+theme_override_colors/font_color = Color(0.74425364, 0.9098697, 0.94021297, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_1o530")
+text = "Menu"
+
+[node name="Label" type="Label" parent="." unique_id=1953177013]
+offset_left = 334.0
+offset_top = 30.0
+offset_right = 796.0
+offset_bottom = 61.0
+theme_override_colors/font_color = Color(0.6003989, 0.8107294, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "*Try different combos for different potions!"
+
+[connection signal="pressed" from="OrangePotion" to="." method="_on_orange_potion_pressed"]
+[connection signal="pressed" from="BluePotion" to="." method="_on_blue_potion_pressed"]
+[connection signal="pressed" from="YellowPotion" to="." method="_on_yellow_potion_pressed"]
+[connection signal="pressed" from="PurplePotion" to="." method="_on_purple_potion_pressed"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Menu Back" to="." method="_on_menu_back_pressed"]
